@@ -1,0 +1,259 @@
+====== LAPORAN SISTEM ====== 
+---------------------------- 
+--------SYSTEMINFO --------- 
+
+Host Name:                 DESKTOP-8QLU3NR
+OS Name:                   Microsoft Windows 11 Pro
+OS Version:                10.0.22631 N/A Build 22631
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          acer
+Registered Organization:   
+Product ID:                00330-80000-00000-AA507
+Original Install Date:     07/03/2025, 08:55:18
+System Boot Time:          06/12/2025, 18:09:08
+System Manufacturer:       Acer
+System Model:              Aspire A514-55
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 154 Stepping 4 GenuineIntel ~1200 Mhz
+BIOS Version:              Insyde Corp. V1.04, 17/02/2022
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+07:00) Bangkok, Hanoi, Jakarta
+Total Physical Memory:     3.800 MB
+Available Physical Memory: 457 MB
+Virtual Memory: Max Size:  8.664 MB
+Virtual Memory: Available: 4.183 MB
+Virtual Memory: In Use:    4.481 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-8QLU3NR
+Hotfix(s):                 7 Hotfix(s) Installed.
+                           [01]: KB5066133
+                           [02]: KB5019178
+                           [03]: KB5021041
+                           [04]: KB5022609
+                           [05]: KB5027397
+                           [06]: KB5066793
+                           [07]: KB5066792
+Network Card(s):           4 NIC(s) Installed.
+                           [01]: Realtek PCIe GbE Family Controller
+                                 Connection Name: Ethernet
+                                 Status:          Media disconnected
+                           [02]: Bluetooth Device (Personal Area Network)
+                                 Connection Name: Bluetooth Network Connection
+                                 Status:          Media disconnected
+                           [03]: MediaTek Wi-Fi 6E MT7922 160MHz Wireless LAN Card
+                                 Connection Name: Wi-Fi
+                                 Status:          Media disconnected
+                           [04]: VirtualBox Host-Only Ethernet Adapter
+                                 Connection Name: Ethernet 3
+                                 DHCP Enabled:    No
+                                 IP address(es)
+                                 [01]: 192.168.56.1
+                                 [02]: fe80::5798:2023:6b1a:8e4f
+Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
+                           Virtualization Enabled In Firmware: Yes
+                           Second Level Address Translation: Yes
+                           Data Execution Prevention Available: Yes
+ 
+-------- CHKDSK -------- 
+Access Denied as you do not have sufficient privileges or
+the disk may be locked by another process.
+You have to invoke this utility running in elevated mode
+and make sure the disk is unlocked.
+ 
+-------- TASKLIST -------- 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        144 K
+Registry                       148 Services                   0     66.872 K
+smss.exe                       544 Services                   0        228 K
+csrss.exe                      892 Services                   0      2.736 K
+wininit.exe                    980 Services                   0      2.000 K
+services.exe                   972 Services                   0      7.280 K
+lsass.exe                     1068 Services                   0     12.356 K
+svchost.exe                   1200 Services                   0     24.544 K
+fontdrvhost.exe               1232 Services                   0      1.344 K
+WUDFHost.exe                  1284 Services                   0      8.660 K
+svchost.exe                   1376 Services                   0     14.492 K
+svchost.exe                   1416 Services                   0      9.700 K
+svchost.exe                   1508 Services                   0      8.520 K
+svchost.exe                   1532 Services                   0      7.924 K
+svchost.exe                   1564 Services                   0     11.604 K
+WUDFHost.exe                  1576 Services                   0     15.800 K
+svchost.exe                   1648 Services                   0     11.280 K
+svchost.exe                   1684 Services                   0     10.592 K
+svchost.exe                   1812 Services                   0     10.284 K
+svchost.exe                   1820 Services                   0      9.376 K
+svchost.exe                   1864 Services                   0      7.832 K
+IntelCpHDCPSvc.exe            1948 Services                   0      4.960 K
+svchost.exe                   1960 Services                   0      8.888 K
+svchost.exe                   1992 Services                   0     16.304 K
+svchost.exe                   2016 Services                   0      5.352 K
+svchost.exe                   1392 Services                   0     10.548 K
+svchost.exe                   2272 Services                   0     12.244 K
+svchost.exe                   2280 Services                   0     14.748 K
+svchost.exe                   2380 Services                   0      7.888 K
+svchost.exe                   2460 Services                   0      7.976 K
+svchost.exe                   2624 Services                   0      6.384 K
+svchost.exe                   2616 Services                   0     16.104 K
+svchost.exe                   2800 Services                   0     12.428 K
+svchost.exe                   2856 Services                   0      7.404 K
+svchost.exe                   2952 Services                   0      4.720 K
+svchost.exe                   2956 Services                   0      7.624 K
+svchost.exe                   2968 Services                   0      5.572 K
+svchost.exe                   3040 Services                   0      6.276 K
+Memory Compression            2216 Services                   0     23.428 K
+svchost.exe                   1720 Services                   0      8.320 K
+svchost.exe                   3144 Services                   0      8.932 K
+svchost.exe                   3244 Services                   0      8.972 K
+svchost.exe                   3252 Services                   0      3.100 K
+svchost.exe                   3384 Services                   0     19.972 K
+svchost.exe                   3436 Services                   0      6.988 K
+svchost.exe                   3444 Services                   0      8.128 K
+svchost.exe                   3504 Services                   0     14.604 K
+svchost.exe                   3628 Services                   0     10.200 K
+svchost.exe                   3740 Services                   0     18.360 K
+svchost.exe                   3764 Services                   0     12.024 K
+spoolsv.exe                   3812 Services                   0     11.852 K
+svchost.exe                   3844 Services                   0     17.248 K
+svchost.exe                   3908 Services                   0      7.344 K
+wlanext.exe                   4000 Services                   0      5.676 K
+conhost.exe                   4028 Services                   0      4.876 K
+ipf_uf.exe                    3336 Services                   0      6.096 K
+svchost.exe                   3208 Services                   0     14.148 K
+svchost.exe                   3560 Services                   0     16.136 K
+OfficeClickToRun.exe          4044 Services                   0     17.360 K
+svchost.exe                   4052 Services                   0     10.412 K
+svchost.exe                   4116 Services                   0     17.268 K
+ipfsvc.exe                    4124 Services                   0      4.024 K
+jhi_service.exe               4132 Services                   0      5.440 K
+OneApp.IGCC.WinService.ex     4168 Services                   0      7.464 K
+MpDefenderCoreService.exe     4252 Services                   0      7.432 K
+RtkAudUService64.exe          4260 Services                   0     12.140 K
+svchost.exe                   4292 Services                   0      9.724 K
+svchost.exe                   4316 Services                   0      5.340 K
+svchost.exe                   4332 Services                   0      8.468 K
+MsMpEng.exe                   4348 Services                   0    183.692 K
+WMIRegistrationService.ex     4372 Services                   0      8.080 K
+svchost.exe                   4380 Services                   0     18.624 K
+svchost.exe                   4436 Services                   0     20.188 K
+AggregatorHost.exe            5772 Services                   0      9.908 K
+svchost.exe                   5864 Services                   0     18.396 K
+svchost.exe                   6280 Services                   0     19.080 K
+svchost.exe                   6232 Services                   0     12.420 K
+SearchIndexer.exe             8980 Services                   0     31.108 K
+NisSrv.exe                    9212 Services                   0      8.780 K
+SecurityHealthService.exe     8292 Services                   0     10.636 K
+svchost.exe                   3956 Services                   0      4.292 K
+svchost.exe                   6220 Services                   0      6.428 K
+svchost.exe                   9716 Services                   0     15.340 K
+svchost.exe                  11048 Services                   0      1.748 K
+svchost.exe                  11084 Services                   0     13.620 K
+svchost.exe                  11152 Services                   0     13.632 K
+svchost.exe                   7492 Services                   0     12.280 K
+svchost.exe                   2256 Services                   0     14.288 K
+svchost.exe                   3604 Services                   0      7.332 K
+svchost.exe                  10720 Services                   0     10.284 K
+svchost.exe                   9696 Services                   0      3.516 K
+svchost.exe                   5560 Services                   0      4.124 K
+svchost.exe                   8332 Services                   0      3.048 K
+svchost.exe                   8604 Services                   0     13.012 K
+svchost.exe                   5396 Services                   0      1.820 K
+svchost.exe                   8340 Services                   0      3.224 K
+svchost.exe                   3272 Services                   0      1.316 K
+audiodg.exe                  10556 Services                   0     16.172 K
+svchost.exe                   6272 Services                   0      8.424 K
+csrss.exe                     6404 Console                    4      4.268 K
+winlogon.exe                 12896 Console                    4      3.396 K
+fontdrvhost.exe              12012 Console                    4      2.556 K
+dwm.exe                       8096 Console                    4    141.120 K
+MoUsoCoreWorker.exe           5744 Services                   0     20.104 K
+svchost.exe                  11644 Services                   0     24.160 K
+ipf_helper.exe                7176 Console                    4      6.796 K
+svchost.exe                   8240 Services                   0      5.808 K
+sihost.exe                   11148 Console                    4     48.452 K
+svchost.exe                  12432 Console                    4      9.288 K
+svchost.exe                   4164 Console                    4     18.568 K
+svchost.exe                   6536 Console                    4      6.500 K
+svchost.exe                   6576 Console                    4     22.188 K
+taskhostw.exe                 9044 Console                    4     18.712 K
+MicrosoftEdgeUpdate.exe       8892 Services                   0      2.608 K
+explorer.exe                  7960 Console                    4    352.260 K
+svchost.exe                   8896 Console                    4     16.556 K
+SearchHost.exe               13220 Console                    4     10.104 K
+StartMenuExperienceHost.e     2872 Console                    4     34.128 K
+RuntimeBroker.exe            12936 Console                    4     11.336 K
+Widgets.exe                  13264 Console                    4     21.268 K
+RuntimeBroker.exe             5908 Console                    4     20.408 K
+svchost.exe                   3532 Console                    4     19.240 K
+ShellExperienceHost.exe      11724 Console                    4     45.024 K
+RuntimeBroker.exe            11788 Console                    4     20.288 K
+dllhost.exe                   5540 Console                    4      8.384 K
+RtkAudUService64.exe          5200 Console                    4      6.180 K
+ctfmon.exe                   10704 Console                    4     20.200 K
+PhoneExperienceHost.exe       4984 Console                    4     31.708 K
+smartscreen.exe               9224 Console                    4      7.204 K
+SecurityHealthSystray.exe    12028 Console                    4      4.764 K
+TextInputHost.exe             7936 Console                    4     37.296 K
+MoNotificationUx.exe          1132 Console                    4      6.016 K
+RtkAudUService64.exe          4900 Console                    4     12.428 K
+OneDrive.exe                  7708 Console                    4     57.940 K
+svchost.exe                   9056 Services                   0     17.156 K
+msedge.exe                    7876 Console                    4     86.108 K
+msedge.exe                     620 Console                    4      6.084 K
+msedge.exe                   11040 Console                    4     30.208 K
+msedge.exe                   10316 Console                    4     23.992 K
+msedge.exe                    4192 Console                    4     15.636 K
+WhatsApp.exe                 13100 Console                    4      1.872 K
+RuntimeBroker.exe            11804 Console                    4     21.492 K
+svchost.exe                   6376 Services                   0      8.320 K
+WmiPrvSE.exe                 11544 Services                   0     14.348 K
+svchost.exe                  10136 Console                    4     12.992 K
+Spotify.exe                   8920 Console                    4    205.596 K
+Spotify.exe                   7928 Console                    4      6.680 K
+Spotify.exe                   9916 Console                    4     54.492 K
+Spotify.exe                   5272 Console                    4     37.520 K
+Spotify.exe                   3104 Console                    4     25.084 K
+ApplicationFrameHost.exe      6644 Console                    4     37.064 K
+SystemSettings.exe             164 Console                    4      2.372 K
+backgroundTaskHost.exe       12324 Console                    4     11.796 K
+RuntimeBroker.exe             8168 Console                    4     11.140 K
+Spotify.exe                   8268 Console                    4    168.840 K
+svchost.exe                   6052 Console                    4     15.104 K
+svchost.exe                   7392 Console                    4      9.252 K
+svchost.exe                   4676 Services                   0      8.940 K
+CrossDeviceService.exe        6932 Console                    4     77.256 K
+RuntimeBroker.exe             3712 Console                    4     11.140 K
+XboxPcTray.exe                4624 Console                    4     69.544 K
+XboxPcAppFT.exe               3188 Console                    4     24.952 K
+WmiPrvSE.exe                  1244 Services                   0     27.088 K
+Photos.exe                     424 Console                    4    149.040 K
+OneDriveStandaloneUpdater     6252 Console                    4      7.308 K
+OneDriveStandaloneUpdater     2908 Console                    4      7.336 K
+svchost.exe                   6624 Services                   0     20.640 K
+svchost.exe                   9912 Services                   0     10.188 K
+TrustedInstaller.exe         11792 Services                   0      7.856 K
+TiWorker.exe                  6924 Services                   0     17.408 K
+svchost.exe                  10364 Services                   0      7.192 K
+FileCoAuth.exe                9788 Console                    4     27.360 K
+prevhost.exe                  7600 Console                    4     15.232 K
+dllhost.exe                   3260 Console                    4     19.212 K
+dllhost.exe                   5812 Console                    4     19.924 K
+cmd.exe                       7632 Console                    4      7.120 K
+conhost.exe                   9848 Console                    4      8.192 K
+OpenConsole.exe              12468 Console                    4     11.996 K
+WindowsTerminal.exe            588 Console                    4    126.436 K
+WmiPrvSE.exe                  1016 Services                   0      9.416 K
+SearchProtocolHost.exe        3348 Services                   0     14.812 K
+SearchFilterHost.exe         13228 Services                   0      9.368 K
+tasklist.exe                  9744 Console                    4      9.664 K
+ 
